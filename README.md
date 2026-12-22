@@ -31,9 +31,16 @@ Windows 10/11 için %100 açık kaynaklı, güvenli ve geri alınabilir **FPS Bo
 
 <p align="center">
   <a href="https://github.com/mehnes29/Mehnex-FPS-Boost-Center">
-    <img src="https://raw.githubusercontent.com/mehnes29/Mehnex-FPS-Boost-Center/main/screenshots/01_boost_home.png" width="49%" alt="Boost Merkezi" />
+    <img src="https://raw.githubusercontent.com/mehnes29/Mehnex-FPS-Boost-Center/main/screenshots/01_hizlandirma_merkezi.png" width="49%" alt="Hızlandırma Merkezi" />
   </a>
   <a href="https://github.com/mehnes29/Mehnex-FPS-Boost-Center">
-    <img src="https://raw.githubusercontent.com/mehnes29/Mehnex-FPS-Boost-Center/main/screenshots/02_sensors_ram_spd.png" width="49%" alt="Sensörler & RAM SPD" />
+    <img src="https://raw.githubusercontent.com/mehnes29/Mehnex-FPS-Boost-Center/main/screenshots/02_isi_ve_sensorler.png" width="49%" alt="Isı & Sensörler" />
+  </a>
+  <br/>
+  <a href="https://github.com/mehnes29/Mehnex-FPS-Boost-Center">
+    <img src="https://raw.githubusercontent.com/mehnes29/Mehnex-FPS-Boost-Center/main/screenshots/03_fan_kontrolu.png" width="49%" alt="Fan Kontrolü" />
+  </a>
+  <a href="https://github.com/mehnes29/Mehnex-FPS-Boost-Center">
+    <img src="https://raw.githubusercontent.com/mehnes29/Mehnex-FPS-Boost-Center/main/screenshots/05_tema_ve_rgb_cerceve.png" width="49%" alt="Tema & RGB Çerçeve" />
   </a>
 </p>
