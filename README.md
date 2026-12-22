@@ -21,6 +21,9 @@
   <a href="https://github.com/mehnes29/Mehnex-FPS-Boost-Center/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/Lisans-MIT%20A%C3%A7%C4%B1k%20Kaynak-10b981?style=for-the-badge" alt="MIT License" />
   </a>
+  <a href="https://www.virustotal.com/gui/file/26d14a2451b61350750c195400f7be49e4be141a5d1b4f09ac726021ff963a8b">
+    <img src="https://img.shields.io/badge/VirusTotal-Temiz%20%2F%20Do%C4%9Frulanm%C4%B1%C5%9F-394eff?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal" />
+  </a>
 </p>
 
 ---
